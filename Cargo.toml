@@ -4,4 +4,4 @@ version = "0.0.1"
 edition = "2024"
 
 [dependencies]
-mc_schem = { git = "https://github.com/pishleback/mc_schem.git", ref = "aa81ecf84fa3433b114f5b4151e9baf888b18f76" }
+mc_schem = { git = "https://github.com/pishleback/mc_schem.git", rev = "aa81ecf84fa3433b114f5b4151e9baf888b18f76" }
